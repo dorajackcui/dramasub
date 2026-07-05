@@ -1,4 +1,4 @@
-# shortdrama-subtitle-localizer
+# dramasub
 
 Utilities for short-drama subtitle localization workflows.
 
