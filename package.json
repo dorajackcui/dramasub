@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "ass:to-excel": "node tools/ass-to-excel.mjs",
+    "ass:from-excel": "node tools/excel-to-ass.mjs",
+    "srt:to-excel": "node tools/srt-to-excel.mjs",
+    "srt:from-excel": "node tools/excel-to-srt.mjs"
+  }
+}
